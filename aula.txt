@@ -1,1 +1,11 @@
-conteúdo adadfs
+aula de git/git hub.
+criamos contas no GitHub
+instalamos git local
+criamos dois repositórios locais
+comandos:
+git init
+git config --global user.name "andrezavan"
+git config --global user.email "andre.zavan@ifpr.edu.br"
+git add .
+git status
+git commit -m "alteração"
